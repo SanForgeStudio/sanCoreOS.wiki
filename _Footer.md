@@ -33,7 +33,7 @@ Before you begin, make sure you have the following installed:
 
 1. Build your COSMOS project to generate an .iso file.
 
-2. Use [Ventoy](https://www.ventoy.net/en/download.html)to burn the ISO to a USB stick without formatting your USB all the time.
+2. Use [Ventoy](https://www.ventoy.net/en/download.html) to burn the ISO to a USB stick without formatting your USB all the time.
 
 3. Plug the USB into your target device.
 
