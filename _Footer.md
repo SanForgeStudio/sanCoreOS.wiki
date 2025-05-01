@@ -11,7 +11,7 @@ sanCore is a custom-built operating system developed using the COSMOS framework 
 Before you begin, make sure you have the following installed:
 
 - [Visual Studio 2022 or later](https://visualstudio.microsoft.com/)
-- .NET SDK (preferably .NET 6 or 7)
+- .NET SDK (preferably .NET 6)
 - COSMOS extension (via Visual Studio Marketplace or [COSMOS GitHub](https://github.com/CosmosOS/Cosmos))
 
 
