@@ -40,8 +40,8 @@ Before you begin, make sure you have the following installed:
 4. Boot and select the USB drive from your BIOS boot menu.
 
 
-**For extra help watch our tutorial video:**
-[YouTube Link]()
+**For extra help watch the tutorial video:**
+[YouTube Link](https://www.youtube.com/watch?v=nHvtTcMIIoo)
 
 
 🧪 # Debugging & Virtual Machines
